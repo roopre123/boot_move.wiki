@@ -7,5 +7,5 @@
 MariaDB + MyBatis + HikariCP Connection Setting <br>
 https://codingnojam.tistory.com/14<br>
 
-eGov + MyBatis + HikariCP + DB Connection Setting(include SqlSession)<br>
+eGov(Spring) + MyBatis + HikariCP + DB Connection Setting(include SqlSession)<br>
 https://blog.aacii.net/41
